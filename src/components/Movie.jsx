@@ -11,7 +11,8 @@ import { apiKey, baseImgURL, baseURL, putImage, youTubeURL } from "./config";
 import AntLoading from "./Loading/AntLoading";
 import NavBar from "./NavBar";
 import toast from "react-hot-toast";
-
+import Title from "./Title";
+import { loadConfigFromFile } from "vite";
 
 export default function Movie() {
   const [movie, setMovie] = useState(null);
@@ -62,6 +63,7 @@ export default function Movie() {
   }, [id]);
   return (
     <>
+      <Title>{movie?.title || "loading..."}</Title>
       <NavBar />
       {movie ? (
         <>
