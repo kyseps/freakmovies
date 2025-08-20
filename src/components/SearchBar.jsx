@@ -1,6 +1,5 @@
 import axios from "axios";
-import React, { useState } from "react";
-import { useContext } from "react";
+import  { useState , useContext } from "react";
 import { NavLink } from "react-router-dom";
 import { useEffect } from "react";
 import { UserContext } from "../context/UserContext";
@@ -43,27 +42,30 @@ export default function SearchBar() {
   }
 
   return (
-    <section className=" flex justify-center align-baseline handle-container mt-8 gap-28 ">
-      <section className=" ml-7 ">
-        <NavLink to="/" className=" p-2 text-rose-600 freakFont text-2xl">
+    <section className=" flex justify-center align-baseline handle-container pt-8 gap-28 ">
+      <section className=" ml-7">
+        <NavLink to="/" className="!p-2 text-danger text-decoration-none freakFont text-xl">
           FreakMovies
         </NavLink>
       </section>
       <div className="relative flex flex-col rounded-xl text-lg grow-[2]">
         <input
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onChange={(e) =>{ 
+            setQuery(e.target.value);
+          }
+        }
           placeholder="Search for a movie,Tvshow,Person ..."
           type="search"
           name=""
           id=""
-          className="rounded-xl text-lg p-2"
+          className="!border-rose-900 !border-1 rounded-xl text-lg p-2"
         />
         <div
-          className={`bg-gray-900 rounded-md absolute mt-11 w-11/12 h-52 z-10 bg-opacity-90  transition-all duration-200 text-white px-6 py-2  ${
+          className={`bg-gray-900  rounded-md absolute mt-11 w-11/12 h-52 z-10 bg-opacity-90  transition-all duration-200 text-white px-6 py-2  ${
             searchResult.length && query
               ? "max-h-[300px] overflow-auto"
-              : "h-0 overflow-hidden"
+              : "!h-0 !overflow-hidden !hidden"
           } `}
         >
           <div onClick={() => setSearchResult([])}>
@@ -98,7 +100,7 @@ export default function SearchBar() {
             type="submit"
             className="bg-green-600 hover:bg-green-500 rounded text-slate-50 sm:text-sm lg:text-lg px-6 py-2"
           >
-            <NavLink to="/login">Login</NavLink>
+            <NavLink to="/login" className="text-white text-decoration-none">Login</NavLink>
           </button>
           <button
             type="submit"

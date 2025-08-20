@@ -1,4 +1,4 @@
-import React from "react";
+
 import { useContext } from "react";
 import { UserContext } from "../context/UserContext";
 
@@ -18,11 +18,11 @@ export default function Login() {
         <form onSubmit={handleLogin} className="flex flex-col gap-4 justify-center items-center">
           <div className="flex flex-col gap-1">
             <label htmlFor="username" className="text-lg text-slate-50">Username</label>
-            <input type="text" name="username" id="username" className="text-slate-700 text-lg rounded p-2 w-96 "  />
+            <input type="text" name="username" id="username" className="text-slate-700 !border-rose-900 rounded-xl !border-1 text-lg rounded p-2 w-96 "  />
           </div>
           <div className="flex flex-col gap-1">
-            <label htmlFor="password" className="text-lg text-slate-50">Password</label>
-            <input type="password" name="password" id="password" className="text-slate-700 text-lg rounded p-2 w-96 " />
+            <label htmlFor="password" className="text-lg  text-slate-50">Password</label>
+            <input type="password" name="password" id="password" className="text-slate-700 text-lg !border-rose-900 rounded-xl !border-1 rounded p-2 w-96 " />
           </div>
           <input type="submit" value="Login" className="text-slate-50 text-lg bg-rose-900 p-2 rounded w-24 mb-28 cursor-pointer" />
         </form>

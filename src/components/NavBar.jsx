@@ -1,4 +1,4 @@
-import React from "react";
+
 import { NavLink } from "react-router-dom";
 import Dropdown from "react-bootstrap/Dropdown";
 import DropdownButton from "react-bootstrap/DropdownButton";
@@ -13,8 +13,8 @@ export default function NavBar() {
             to="/"
             className={({ isActive }) =>
               isActive
-                ? "bg-rose-600 text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
-                : "text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
+                ? "!no-underline !text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
+                : "!no-underline !text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
             }
           >
             Movies
@@ -25,8 +25,8 @@ export default function NavBar() {
             to="/tvShow"
             className={({ isActive }) =>
               isActive
-                ? "bg-rose-600 text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
-                : "text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
+                ? "!no-underline !text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
+                : "!no-underline !text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
             }
           >
             TVshows
@@ -37,8 +37,8 @@ export default function NavBar() {
             to="/people"
             className={({ isActive }) =>
               isActive
-                ? "bg-rose-600 text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
-                : "text-slate-50 text-lg hover:bg-rose-600 py-4 px-3 rounded"
+                ? "text-decoration-none bg-rose-600 text-white text-lg hover:bg-rose-600 py-4 px-3 rounded"
+                : "text-decoration-none text-white text-lg hover:bg-rose-600 py-4 px-3 rounded"
             }
           >
             People

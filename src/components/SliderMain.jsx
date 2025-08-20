@@ -1,9 +1,9 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import axios from "axios";
 import { apiKey, baseImgURL, baseURL, putImage } from "./config";
-import { Autoplay, Navigation } from "swiper";
+import { Autoplay, Navigation } from "swiper/modules";
 import { NavLink } from "react-router-dom";
 import MovieCard from "./MovieCard/MovieCard";
 import { Segmented } from "antd";

@@ -1,5 +1,5 @@
 import axios from "axios";
-import React, { useState } from "react";
+import { useState } from "react";
 import { useEffect } from "react";
 import { apiKey, baseImgURL, baseURL } from "./config";
 
@@ -39,7 +39,7 @@ export default function People() {
                   className="rounded-lg"
                   src={`${baseImgURL}/w780/${person.profile_path}`}
                 />
-                <p className="text-rose-600 text-base">{person.name}</p>
+                <p className="text-rose-600 text-base">{person.name}</p>  
               </div>
             );
           })}

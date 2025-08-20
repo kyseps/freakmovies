@@ -1,5 +1,5 @@
-import React from "react";
-import { baseImgURL, putImage } from "../config";
+
+import { baseImgURL} from "../config";
 
 export default function SlideshowCard({ item }) {
   return (

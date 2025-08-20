@@ -1,5 +1,3 @@
-import React from "react";
-import { putImage } from "../config";
 
 export default function MovieCard({ img, title, rate }) {
   return (
