@@ -1,17 +1,16 @@
 import axios from "axios";
-import React from "react";
 import { useEffect } from "react";
 import { useContext } from "react";
 import { useState } from "react";
 import { UserContext } from "../context/UserContext";
 import { useParams } from "react-router-dom";
-import { Autoplay, Navigation } from "swiper";
+import { Autoplay, Navigation } from "swiper/modules";
 import { SwiperSlide, Swiper } from "swiper/react";
 import { apiKey, baseImgURL, baseURL, putImage, youTubeURL } from "./config";
 import AntLoading from "./Loading/AntLoading";
 import NavBar from "./NavBar";
 import toast from "react-hot-toast";
-
+import Title from "./Title";
 
 export default function Movie() {
   const [movie, setMovie] = useState(null);
@@ -62,6 +61,7 @@ export default function Movie() {
   }, [id]);
   return (
     <>
+      <Title>{movie?.title || "loading..."}</Title>
       <NavBar />
       {movie ? (
         <>

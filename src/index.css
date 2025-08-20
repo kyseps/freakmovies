@@ -1,12 +1,8 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
+@import "tailwindcss";
 
 body {
   box-sizing: border-box;
-  font-family: "Work Sans", sans-serif;
-  /* height: 2000px; */
+  font-family: "Work Sans", sans-serif !important;
 }
 
 .freakFont {
@@ -17,6 +13,10 @@ body {
   width: 80%;
   margin-left: auto;
   margin-right: auto;
+}
+
+a{
+  text-decoration: none;
 }
 
 a:hover {

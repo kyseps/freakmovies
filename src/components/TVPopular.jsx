@@ -1,6 +1,6 @@
 import axios from "axios";
-import React, { useEffect, useState, useRef } from "react";
-import { apiKey, baseImgURL, baseURL, putImage } from "./config";
+import { useEffect, useState} from "react";
+import { apiKey, baseURL, putImage } from "./config";
 
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -11,7 +11,7 @@ import "swiper/css/effect-coverflow";
 import "swiper/css/pagination";
 
 // import required modules
-import { EffectCoverflow, Pagination, Autoplay } from "swiper";
+import { EffectCoverflow, Pagination, Autoplay } from "swiper/modules";
 import { NavLink } from "react-router-dom";
 
 export default function TVPopular() {

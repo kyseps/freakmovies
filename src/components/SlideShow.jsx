@@ -1,15 +1,14 @@
-import React from "react";
+
 
 import { Swiper, SwiperSlide } from "swiper/react";
 
-import { Navigation, Autoplay } from "swiper";
+import { Navigation} from "swiper/modules";
 import "swiper/css/navigation";
 import "swiper/css";
 import "../styleswiper.css";
 import { useState } from "react";
 import axios from "axios";
 import { useEffect } from "react";
-import { baseImgURL } from "./config";
 import { NavLink } from "react-router-dom";
 import SlideshowCard from "./slideshowCard/SlideshowCard";
 
@@ -31,7 +30,7 @@ export default function SlideShow() {
       <Swiper
         navigation={true}
         modules={[Navigation]}
-        className="mySwiper bg-rose-700"
+        className="mySwiper"
         autoplay
       >
         {trendingMovies.map((item) => {
